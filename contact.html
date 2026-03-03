@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Suparno</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><a href="index.html">Supa<span>rno</span></a></div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resources.html">Code Resources</a></li>
+                <li><a href="blog.html">Journal</a></li>
+                <li><a href="interview.html">Test Your Knowledge</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li class="mobile-cta-wrapper"><a href="contact.html" class="cta-btn mobile-cta">Book Consultation</a></li>
+            </ul>
+            <a href="contact.html" class="cta-btn desktop-cta">Book Consultation</a>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="container">
+            <div class="grid-2">
+                <div class="card">
+                    <h2 style="margin-bottom: 1rem; color: var(--sf-blue);">Book a Consultation</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 1rem;">Secure a 30-minute technical deep dive, architecture review, or career strategy session.</p>
+                    <button
+                        type="button"
+                        class="cta-btn"
+                        style="width: 100%;"
+                        onclick="Calendly.initPopupWidget({ url: 'https://calendly.com/pal-suparno2001/30min' }); return false;"
+                    >
+                        Schedule time with me
+                    </button>
+                    <p style="margin-top: 0.8rem; color: var(--text-muted); font-size: 0.92rem;">
+                        Prefer direct link?
+                        <a href="https://calendly.com/pal-suparno2001/30min" target="_blank" rel="noopener noreferrer" style="color: var(--sf-blue); font-weight: 700;">
+                            Open Calendly
+                        </a>
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2 style="margin-bottom: 1rem;">Project Inquiry</h2>
+                    <form name="submit-to-google-sheet" onsubmit="handleFormSubmit(event)">
+                        <label style="font-weight: bold; color: var(--sf-dark);">Name</label>
+                        <input type="text" name="Name" required>
+                        
+                        <label style="font-weight: bold; color: var(--sf-dark);">Email</label>
+                        <input type="email" name="Email" required>
+                        
+                        <label style="font-weight: bold; color: var(--sf-dark);">Project Details</label>
+                        <textarea name="ProjectDetails" required rows="6" placeholder="Briefly describe your SFMC implementation needs..."></textarea>
+                        
+                        <button type="submit" class="cta-btn" style="width: 100%;">Send Requirement</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Suparno. All rights reserved.</p>
+            <p>Enterprise <span class="sf-blue">Salesforce Marketing Cloud</span> Consultant</p>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-box">
+            <div style="width: 60px; height: 60px; background: #22c55e; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 1.5rem; box-shadow: 0 4px 15px rgba(34, 197, 94, 0.4);">✓</div>
+            <h2 style="margin-bottom: 1rem; color: var(--text-main);">Requirement Received!</h2>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">Your project details have been successfully submitted to the server. I will be in touch shortly.</p>
+            <button class="cta-btn" onclick="closeModal()" style="width: 100%;">Close Window</button>
+        </div>
+    </div>
+
+    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journal | Suparno</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><a href="index.html">Supa<span>rno</span></a></div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resources.html">Code Resources</a></li>
+                <li><a href="blog.html" class="active">Journal</a></li>
+                <li><a href="interview.html">Test Your Knowledge</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li class="mobile-cta-wrapper"><a href="contact.html" class="cta-btn mobile-cta">Book Consultation</a></li>
+            </ul>
+            <a href="contact.html" class="cta-btn desktop-cta">Book Consultation</a>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="container page-shell">
+            <div class="page-header">
+                <h1 class="page-title">The SFMC Journal.</h1>
+                <p class="page-subtitle">Deep dives into architecture, Data Cloud, and multi-channel strategy execution.</p>
+            </div>
+
+            <section class="journal-group">
+                <h2 class="journal-group-title">Data Cloud Deep Dive</h2>
+                <article class="blog-post">
+                    <span class="meta">March 04, 2026</span>
+                    <h3>Data Cloud Architecture for Activation-Ready Profiles</h3>
+                    <p>The biggest failure pattern in Data Cloud programs is building ingestion pipelines without activation intent. If profile design is not aligned to downstream use cases, teams collect data but cannot move fast in campaigns.</p>
+                    <button class="read-more-btn" type="button" aria-expanded="false">Read more</button>
+                    <div class="blog-more" hidden>
+                        <p>Start with segment outcomes and reverse-engineer required profile attributes, calculated insights, and refresh cadence. This keeps model scope practical and avoids over-modeling low-value entities.</p>
+                        <p>Identity resolution should be tuned as an operating process, not a one-time setup. Define ownership for match rule updates, confidence threshold reviews, and source-level anomaly monitoring.</p>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <span class="meta">February 24, 2026</span>
+                    <h3>Identity Resolution: Governance Before Complexity</h3>
+                    <p>Advanced matching logic is only useful when governance is explicit. Deterministic and probabilistic rules must be tied to business tolerance for merge risk.</p>
+                    <button class="read-more-btn" type="button" aria-expanded="false">Read more</button>
+                    <div class="blog-more" hidden>
+                        <p>Implement survivorship strategy per attribute group: contactability, legal identity, engagement recency, and channel preference. Different domains need different authority rules.</p>
+                        <p>Run controlled cohorts to validate merge quality before enterprise rollout. A staged release model prevents large-scale profile corruption and protects activation trust.</p>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <span class="meta">February 10, 2026</span>
+                    <h3>Calculated Insights That Actually Drive Decisions</h3>
+                    <p>Many teams create dozens of metrics in Data Cloud and use only two. Effective calculated insights are decision-first: each metric must map to a segment or journey branch.</p>
+                    <button class="read-more-btn" type="button" aria-expanded="false">Read more</button>
+                    <div class="blog-more" hidden>
+                        <p>Prioritize operational metrics such as recency-frequency value bands, category velocity, and response propensity that can directly influence channel, timing, and offer strategy.</p>
+                        <p>Define freshness SLA by use case. Loyalty and weekly nurture can tolerate slower refresh, but abandonment or post-transaction messaging requires near-real-time alignment.</p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="journal-group">
+                <h2 class="journal-group-title">Agentforce & Agentic Marketing</h2>
+                <article class="blog-post">
+                    <span class="meta">March 02, 2026</span>
+                    <h3>Designing Agentforce for Marketing Operations</h3>
+                    <p>Agentforce creates value when it reduces operational latency for marketers: faster audience readiness, better campaign QA, and intelligent workflow recommendations.</p>
+                    <button class="read-more-btn" type="button" aria-expanded="false">Read more</button>
+                    <div class="blog-more" hidden>
+                        <p>Start with bounded agent tasks where outcome quality is measurable. Good first targets include campaign checklist validation, asset dependency checks, and audience anomaly alerts.</p>
+                        <p>Use human-in-the-loop approval for high-impact actions. Agentic systems should accelerate decisioning, but governance must remain explicit for compliance and brand safety.</p>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <span class="meta">February 18, 2026</span>
+                    <h3>Agentic Marketing Control Loop: Observe, Decide, Execute</h3>
+                    <p>Agentic marketing is not just AI-generated content. The real power is a control loop where the system observes behavior, decides next-best action, and executes through approved orchestration pathways.</p>
+                    <button class="read-more-btn" type="button" aria-expanded="false">Read more</button>
+                    <div class="blog-more" hidden>
+                        <p>Define guardrails per action class: audience eligibility, channel limits, frequency caps, and legal constraints. The system should never operate outside policy-defined boundaries.</p>
+                        <p>Build feedback into each execution cycle. If downstream outcomes degrade, agents should revert to safer fallback logic and trigger operational review automatically.</p>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <span class="meta">January 27, 2026</span>
+                    <h3>Prompt + Policy Patterns for Enterprise Agent Deployments</h3>
+                    <p>Strong agent performance depends on two assets: prompt architecture and policy architecture. One guides reasoning quality, the other enforces enterprise safety.</p>
+                    <button class="read-more-btn" type="button" aria-expanded="false">Read more</button>
+                    <div class="blog-more" hidden>
+                        <p>Separate static policy from dynamic instructions. Policy should encode non-negotiables such as consent, legal copy constraints, and escalation rules.</p>
+                        <p>Keep prompts modular. Reusable prompt components for audience interpretation, channel selection, and message objective improve consistency and maintainability.</p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="journal-group">
+                <h2 class="journal-group-title">Marketing Cloud Next</h2>
+                <article class="blog-post">
+                    <span class="meta">February 29, 2026</span>
+                    <h3>Marketing Cloud Next: Migration Without Operational Shock</h3>
+                    <p>Moving to Marketing Cloud Next is a transformation program, not a feature migration. Teams need a dual-run strategy that protects live campaign performance during transition.</p>
+                    <button class="read-more-btn" type="button" aria-expanded="false">Read more</button>
+                    <div class="blog-more" hidden>
+                        <p>Map existing journeys by business criticality, then migrate in waves: low-risk nurture first, then operational journeys, then high-volume commercial flows with rollback plans.</p>
+                        <p>Maintain a shared parity dashboard for audience counts, send timing, and conversion outcomes across old and new stacks to detect regression early.</p>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <span class="meta">February 14, 2026</span>
+                    <h3>From DE-Centric to Model-Centric Marketing Execution</h3>
+                    <p>Teams built on Data Extension-heavy workflows need a mindset shift toward model-centric design. The value comes from reusable profile models, not one-off campaign tables.</p>
+                    <button class="read-more-btn" type="button" aria-expanded="false">Read more</button>
+                    <div class="blog-more" hidden>
+                        <p>Define canonical business entities and lifecycle events first. Then design campaign logic to consume those models consistently across channels.</p>
+                        <p>This reduces duplication, improves analytics coherence, and shortens campaign build cycles once the core model is stable.</p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="journal-group">
+                <h2 class="journal-group-title">Execution Engineering</h2>
+                <article class="blog-post">
+                    <span class="meta">January 30, 2026</span>
+                    <h3>API Reliability Blueprint for Marketing Systems</h3>
+                    <p>Marketing platforms fail at scale when API design ignores traffic bursts. Reliability engineering is now a core marketing capability, not just a backend concern.</p>
+                    <button class="read-more-btn" type="button" aria-expanded="false">Read more</button>
+                    <div class="blog-more" hidden>
+                        <p>Implement idempotency keys, layered retries, and response classification to separate transient failure from hard failure. This prevents duplicate sends and uncontrolled retries.</p>
+                        <p>Operational dashboards should include queue depth, timeout rates, and SLA variance by integration route so teams can act before business impact escalates.</p>
+                    </div>
+                </article>
+            </section>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Suparno. All rights reserved.</p>
+            <p>Enterprise <span class="sf-blue">Salesforce Marketing Cloud</span> Consultant</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

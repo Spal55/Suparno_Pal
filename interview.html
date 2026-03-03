@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Prep | Suparno</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><a href="index.html">Supa<span>rno</span></a></div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resources.html">Code Resources</a></li>
+                <li><a href="blog.html">Journal</a></li>
+                <li><a href="interview.html" class="active">Test Your Knowledge</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li class="mobile-cta-wrapper"><a href="contact.html" class="cta-btn mobile-cta">Book Consultation</a></li>
+            </ul>
+            <a href="contact.html" class="cta-btn desktop-cta">Book Consultation</a>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="container page-shell">
+            <div class="page-header" style="margin-bottom: 3rem;">
+                <h1 class="page-title">Test Your SFMC Knowledge</h1>
+                <p class="page-subtitle">Test your knowledge across 100 of the most frequently asked technical questions.</p>
+            </div>
+
+            <div class="quiz-tabs">
+                <button class="quiz-tab active" id="tab-easy" onclick="initQuiz('easy')">Level 1: Fundamentals</button>
+                <button class="quiz-tab" id="tab-medium" onclick="initQuiz('medium')">Level 2: Architecture</button>
+                <button class="quiz-tab" id="tab-hard" onclick="initQuiz('hard')">Level 3: Development</button>
+                <button class="quiz-tab" id="tab-expert" onclick="initQuiz('expert')">Level 4: Data Cloud & Expert</button>
+            </div>
+
+            <div class="quiz-container" id="quiz-container" style="margin-bottom: 5rem;">
+                <div class="quiz-header">
+                    <span id="quiz-progress" style="font-weight: bold; color: var(--text-muted);">Question 1 of X</span>
+                    <span id="quiz-score" class="quiz-score">Score: 0</span>
+                </div>
+                <h2 id="question-text" class="question-text">Loading question...</h2>
+                <div id="options-grid" class="options-grid"></div>
+                <div id="explanation-box" class="explanation-box"></div>
+                <button id="next-btn" class="cta-btn next-btn">Next Question →</button>
+            </div>
+
+            <h2 style="font-size: 2.2rem; color: var(--sf-dark); margin-bottom: 2rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem;">Quick Reference Guides</h2>
+
+            <div class="qa-section">
+                <h3 style="font-size: 1.5rem; color: var(--sf-blue); margin-bottom: 1.5rem;">Essential SQL Queries</h3>
+                <div class="qa-item">
+                    <span class="qa-q">1. Retrieve Opens in the last 30 Days</span>
+                    <span class="qa-a"><pre style="margin-top:0.5rem; padding:1rem; border-radius:8px;"><code>SELECT * FROM _Open WHERE EventDate > DATEADD(day,-30,GETDATE())</code></pre></span>
+                </div>
+                <div class="qa-item">
+                    <span class="qa-q">2. Aggregate Clicks by Subscriber</span>
+                    <span class="qa-a"><pre style="margin-top:0.5rem; padding:1rem; border-radius:8px;"><code>SELECT SubscriberKey, COUNT(*) as TotalClicks FROM _Click GROUP BY SubscriberKey</code></pre></span>
+                </div>
+            </div>
+
+            <div class="qa-section">
+                <h3 style="font-size: 1.5rem; color: var(--sf-blue); margin-bottom: 1.5rem;">Real-World Architecture Scenarios</h3>
+                <div class="qa-item">
+                    <span class="qa-q">Scenario: Design architecture for sending emails to 5M users daily.</span>
+                    <span class="qa-a">Solution: Do not use Journey Builder. Use Automation Studio. Set up a master data extraction, segment via SQL Query Activities (chunked using Modulo if necessary to avoid 30-minute timeouts), and output to optimized Sendable Data Extensions. Execute via User-Initiated Sends within the Automation.</span>
+                </div>
+            </div>
+
+            <h2 style="font-size: 2.2rem; color: var(--sf-dark); margin: 4rem 0 2rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem;">Scenario-Based Interview Practice (Non-Quiz)</h2>
+            <div class="qa-section">
+                <h3 style="font-size: 1.5rem; color: var(--sf-blue); margin-bottom: 1.5rem;">How to Structure Your Answer</h3>
+                <div class="qa-item">
+                    <span class="qa-q">1. Multi-BU Data Governance Scenario</span>
+                    <span class="qa-a">Question: Your enterprise has 8 Business Units, shared customers, and strict consent policies by region. How would you design Contact Builder, Publication Lists, and synchronized data flows to prevent over-messaging and legal risk?<br><br>What interviewers expect: Explain parent-child BU strategy, centralized consent model, key relationships in Contact Builder, suppression logic, and a governance process for new sends.</span>
+                </div>
+                <div class="qa-item">
+                    <span class="qa-q">2. Broken Journey Entry Criteria</span>
+                    <span class="qa-a">Question: A Journey stopped admitting new contacts after a deployment. Existing contacts continue, but no fresh entries are happening. Walk through your debugging checklist.<br><br>What interviewers expect: Cover entry DE validation, field datatype mismatches, filter criteria checks, automation dependency checks, and rollback/quick-fix approach with monitoring.</span>
+                </div>
+                <div class="qa-item">
+                    <span class="qa-q">3. API Throughput and Reliability Under Load</span>
+                    <span class="qa-a">Question: A product launch causes 10x traffic, and triggered send APIs start timing out intermittently. How do you stabilize delivery without losing personalization?<br><br>What interviewers expect: Discuss queueing/retry strategy, idempotency keys, payload minimization, fallback templates, and a phased traffic ramp with observability metrics.</span>
+                </div>
+                <div class="qa-item">
+                    <span class="qa-q">4. SQL Performance Tuning in Automation Studio</span>
+                    <span class="qa-a">Question: A segmentation query now exceeds the 30-minute execution limit. How would you redesign the process?<br><br>What interviewers expect: Break query into staging steps, pre-filter large sets, reduce joins, select only needed columns, and schedule dependent activities with checkpoints.</span>
+                </div>
+                <div class="qa-item">
+                    <span class="qa-q">5. Post-Incident Communication Scenario</span>
+                    <span class="qa-a">Question: A wrong audience received a campaign due to a data extension mapping issue. How do you handle technical recovery and stakeholder communication?<br><br>What interviewers expect: A clear incident response flow: pause sends, assess blast radius, create suppression/remediation DEs, notify stakeholders with timeline, and implement preventive controls.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Suparno. All rights reserved.</p>
+            <p>Enterprise <span class="sf-blue">Salesforce Marketing Cloud</span> Consultant</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Resources | Suparno</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* --- ENHANCED CODE WINDOW UI --- */
+        .code-window {
+            background: #0f172a;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-top: 1rem;
+            margin-bottom: 2rem;
+            border: 1px solid #334155;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .code-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #1e293b;
+            padding: 0.6rem 1rem;
+            border-bottom: 1px solid #334155;
+        }
+        .code-lang {
+            color: #94a3b8;
+            font-family: monospace;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        .copy-btn {
+            background: transparent;
+            color: #cbd5e1;
+            border: 1px solid #475569;
+            padding: 0.3rem 0.8rem;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            transition: all 0.2s;
+        }
+        .copy-btn:hover {
+            background: #334155;
+            color: white;
+            border-color: #94a3b8;
+        }
+        .copy-btn svg { width: 14px; height: 14px; fill: currentColor; }
+        .code-window pre {
+            margin: 0;
+            border: none;
+            border-radius: 0;
+            background: transparent;
+            padding: 1.5rem;
+            max-height: 500px;
+            overflow-y: auto;
+            scrollbar-width: thin;
+            scrollbar-color: #475569 #0f172a;
+        }
+        .project-badge {
+            display: inline-block;
+            background: #e0f2fe;
+            color: var(--sf-blue);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><a href="index.html">Supa<span>rno</span></a></div>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resources.html" class="active">Code Resources</a></li>
+                <li><a href="blog.html">Journal</a></li>
+                <li><a href="interview.html">Test Your Knowledge</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li class="mobile-cta-wrapper"><a href="contact.html" class="cta-btn mobile-cta">Book Consultation</a></li>
+            </ul>
+
+            <a href="contact.html" class="cta-btn desktop-cta">Book Consultation</a>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="container">
+        
+        <div class="page-header">
+            <h1 class="page-title">Architecture & Code Library</h1>
+            <p class="page-subtitle">Explore my featured platform builds, proprietary internal SFMC tools, and a repository of essential developer snippets.</p>
+        </div>
+
+        <h2 style="font-size: 2rem; margin-bottom: 1.5rem; color: var(--sf-blue); border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem;">
+            Featured Projects & Experience
+        </h2>
+        <div class="grid-2" style="margin-bottom: 4rem;">
+            <div class="card">
+                <span class="project-badge">Automation Engineering</span>
+                <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">CloudPage DE Creator & Import Utility</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1rem;">Designed an automated Data Extension creation workflow through CloudPages with form and spreadsheet upload options, reducing manual setup effort and improving campaign launch speed.</p>
+            </div>
+            <div class="card">
+                <span class="project-badge">Consulting & Leadership</span>
+                <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">KPI Dashboards, Hours Portal & API Integrations</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1rem;">Delivered architecture and implementation for KPI dashboards, team productivity logging portals, and integration-ready API modules across Marketing Cloud and Data Cloud programs.</p>
+            </div>
+        </div>
+
+        <h2 style="font-size: 2rem; margin-bottom: 1.5rem; color: var(--sf-blue); border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem;">
+            Industry Program Expertise
+        </h2>
+        <div class="grid-2" style="margin-bottom: 4rem;">
+            <div class="card">
+                <span class="project-badge">Retail</span>
+                <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Customer Lifecycle & Revenue Journeys</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1rem;">Architected retail lifecycle communication including acquisition, cart recovery, post-purchase nurture, and loyalty retention flows with audience governance and performance-led optimization.</p>
+            </div>
+            <div class="card">
+                <span class="project-badge">Life Sciences</span>
+                <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Consent-Centric, Regulated Engagement Design</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1rem;">Built compliant multi-step communication frameworks with consent controls, secure segmentation logic, and robust data traceability for regulated life sciences communication journeys.</p>
+            </div>
+        </div>
+
+        <h2 style="font-size: 2rem; margin-bottom: 1.5rem; color: var(--sf-blue); border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem;">
+            Proprietary SFMC Portals
+        </h2>
+
+        <div class="card" style="margin-bottom: 3rem;">
+            <h3 style="margin-bottom: 0.5rem; font-size: 1.8rem; color: var(--sf-dark);">Automated DE Creator via SSJS API</h3>
+            <p style="color: var(--text-muted); margin-bottom: 1.5rem;">A complete frontend application that allows users to upload a CSV and automatically generate the corresponding Data Extension schema via the SFMC Core API.</p>
+            
+            <div class="code-window">
+                <div class="code-header">
+                    <span class="code-lang">SSJS & HTML Frontend</span>
+                    <button class="copy-btn" onclick="copyCode(this)"><svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg> Copy Code</button>
+                </div>
+                <pre><code>&lt;script runat="server"&gt;
+    Platform.Load("core", "1");
+    var postData = null;
+    try {
+        if (Platform.Request.Method == "POST") {
+            postData = Platform.Request.GetPostData();
+        }
+    } catch (e) {
+        postData = null;
+    }
+    if (postData && postData.length &gt; 0) {
+        try {
+            if (postData.indexOf("deName=") &gt; -1 && postData.indexOf("{") !== 0) {
+                var nameCheck = Platform.Request.GetFormField("deName");
+                var existingDE = DataExtension.Retrieve({ Property: "Name", SimpleOperator: "equals", Value: nameCheck });
+                if (existingDE && existingDE.length &gt; 0) {
+                    Write("true");
+                } else {
+                    Write("false");
+                }
+            } else if (postData.indexOf("{") === 0) {
+                var payload = Platform.Function.ParseJSON(postData);
+                if (!payload.action || payload.action === "create") {
+                    var deObj = payload.deDefinition || payload;
+                    var targetName = deObj.Name;
+                    deObj.CategoryID = 676455; 
+                    var result = "";
+                    var creationSuccess = false;
+                    try {
+                        result = DataExtension.Add(deObj);
+                        if (result == "OK" || result == "Created") {
+                            creationSuccess = true;
+                        } else if (result && typeof result === "string" && result.indexOf("Error") === -1) {
+                            creationSuccess = true;
+                        } else if (result === null || result === undefined) {
+                            creationSuccess = true;
+                        }
+                    } catch (e) {
+                        var checkDE = DataExtension.Retrieve({ Property: "Name", SimpleOperator: "equals", Value: targetName });
+                        if (checkDE && checkDE.length &gt; 0) {
+                            creationSuccess = true;
+                            result = "Recovered from error (DE exists)";
+                        } else {
+                            throw new Error("Creation Failed: " + e.message);
+                        }
+                    }
+                    if (!creationSuccess) {
+                        var doubleCheck = DataExtension.Retrieve({ Property: "Name", SimpleOperator: "equals", Value: targetName });
+                        if (doubleCheck && doubleCheck.length &gt; 0) {
+                            creationSuccess = true;
+                        }
+                    }
+                    if (creationSuccess) {
+                        Write("###JSON_START###");
+                        Write(Stringify({ status: "Success", message: "DE Created Successfully" }));
+                        Write("###JSON_END###");
+                    } else {
+                        throw new Error("SFMC Error: " + result);
+                    }
+                } else if (payload.action === "import") {
+                    var deName = payload.deName;
+                    var rows = payload.dataRows;
+                    var inserted = 0;
+                    if (rows && rows.length &gt; 0) {
+                        for (var i = 0; i &lt; rows.length; i++) {
+                            var row = rows[i];
+                            var props = [];
+                            var vals = [];
+                            for (var k in row) {
+                                if (row.hasOwnProperty(k)) {
+                                    props.push(k);
+                                    vals.push(row[k]);
+                                }
+                            }
+                            try {
+                                var res = Platform.Function.InsertData(deName, props, vals);
+                                if (res == 1) inserted++;
+                            } catch (e) {}
+                        }
+                    }
+                    Write("###JSON_START###");
+                    Write(Stringify({ status: "Success", message: "Imported " + inserted + " rows." }));
+                    Write("###JSON_END###");
+                }
+            }
+        } catch (error) {
+            Write("###JSON_START###");
+            Write(Stringify({ status: "Error", message: "Server Error: " + error.message }));
+            Write("###JSON_END###");
+        }
+    } else {
+&lt;/script&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Create Data Extension&lt;/title&gt;
+    &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"&gt;&lt;/script&gt;
+    &lt;style&gt;
+        body { font-family: 'Arial', sans-serif; background-color: #f2dad0; color: #333; margin: 0; padding: 0; display: flex; min-height: 100vh; flex-direction: column; }
+        header { background-color: #865348; color: white; padding: 10px 0; text-align: center; width: 100%; }
+        h1 { margin: 0; font-size: 24px; }
+        .container { max-width: 800px; margin: 20px auto; padding: 20px; background-color: #f2dad0; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); border-radius: 8px; text-align: center; }
+        .form-group { display: flex; justify-content: center; align-items: center; margin-bottom: 20px; margin-top: 10px; }
+        label { margin-right: 10px; font-weight: bold; font-size: 13px; text-align: right; width: 200px; }
+        input[type="text"], select, input[type="file"] { margin-right: 10px; padding: 6px; border: 1px solid #ccc; border-radius: 3px; width: 200px; }
+        input:disabled, select:disabled { background-color: #e9e9e9; cursor: not-allowed; }
+        button { background-color: #865348; color: white; border: none; padding: 6px 14px; text-align: center; text-decoration: none; display: inline-block; font-size: 14px; margin: 4px 2px; cursor: pointer; border-radius: 3px; }
+        button:hover { background-color: #45a049; }
+        .toast { visibility: hidden; max-width: 50%; margin: 0 auto; background-color: #333; color: #fff; text-align: center; border-radius: 5px; padding: 16px; position: fixed; z-index: 100; left: 50%; bottom: 30px; font-size: 17px; transform: translateX(-50%); }
+        .toast.show { visibility: visible; animation: fadein 0.5s, fadeout 0.5s 2.5s; }
+        @keyframes fadein { from { bottom: 0; opacity: 0; } to { bottom: 30px; opacity: 1; } }
+        @keyframes fadeout { from { bottom: 30px; opacity: 1; } to { bottom: 0; opacity: 0; } }
+        .field-group { margin-bottom: 20px; border: 1px solid #ccc; padding: 10px; border-radius: 5px; text-align: left; background: #fff; }
+        .remove-field { background-color: red; margin-top: 10px; }
+        .decimal-length-group { display: flex; justify-content: center; align-items: center; margin-bottom: 20px; margin-top: 10px; }
+        .csv-upload-box { background-color: #fff; padding: 20px; border: 2px dashed #865348; margin-bottom: 30px; border-radius: 5px; }
+        #importSection { display: none; margin-top: 30px; padding-top: 20px; border-top: 2px solid #865348; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;&lt;h1&gt;Create Data Extension&lt;/h1&gt;&lt;/header&gt;
+    &lt;div class="container"&gt;
+        &lt;div class="csv-upload-box" id="csvBox"&gt;
+            &lt;h3&gt;Step 1: Upload CSV (Optional)&lt;/h3&gt;
+            &lt;p&gt;Upload a file to auto-fill the field list below.&lt;/p&gt;
+            &lt;input type="file" id="csvFile" accept=".csv" /&gt;
+            &lt;button type="button" onclick="loadCSV()"&gt;Auto-Fill Form&lt;/button&gt;
+        &lt;/div&gt;
+        &lt;form id="deForm"&gt;
+            &lt;div class="form-group"&gt;
+                &lt;label for="deName"&gt;Data Extension Name:&lt;/label&gt;
+                &lt;input type="text" id="deName" name="deName" required&gt;
+            &lt;/div&gt;
+            &lt;div class="form-group"&gt;
+                &lt;label for="deDescription"&gt;Description:&lt;/label&gt;
+                &lt;input type="text" id="deDescription" name="deDescription"&gt;
+            &lt;/div&gt;
+            &lt;div class="form-group"&gt;
+                &lt;label for="isSendable"&gt;Is Sendable:&lt;/label&gt;
+                &lt;select id="isSendable" name="isSendable" required onchange="toggleSendable()"&gt;
+                    &lt;option value="No"&gt;No&lt;/option&gt;
+                    &lt;option value="Yes"&gt;Yes&lt;/option&gt;
+                &lt;/select&gt;
+            &lt;/div&gt;
+            &lt;div id="fieldsContainer"&gt;&lt;/div&gt;
+            &lt;button type="button" onclick="addField()"&gt;Add Another Field&lt;/button&gt;
+            &lt;div class="form-group"&gt;&lt;button type="submit"&gt;Create DE&lt;/button&gt;&lt;/div&gt;
+        &lt;/form&gt;
+        &lt;div id="importSection"&gt;
+            &lt;h3&gt;Step 2: Import Data&lt;/h3&gt;
+            &lt;p&gt;DE Created! Click below to import the data from your CSV.&lt;/p&gt;
+            &lt;button type="button" id="btnImport" onclick="importData()"&gt;Import Data&lt;/button&gt;
+        &lt;/div&gt;
+        &lt;div id="uploadStatus" class="toast"&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;script&gt;
+        var rawCSVData = [];
+        
+        function showToast(message) {
+            var toast = document.getElementById("uploadStatus");
+            toast.innerText = message;
+            toast.className = "toast show";
+            setTimeout(function() { toast.className = toast.className.replace("show", ""); }, 3000);
+        }
+
+        function loadCSV() {
+            var fileInput = document.getElementById('csvFile');
+            if (!fileInput.files.length) { showToast("Select a CSV file first."); return; }
+            Papa.parse(fileInput.files[0], {
+                header: true, skipEmptyLines: true,
+                complete: function(results) {
+                    if (results.data && results.data.length &gt; 0) {
+                        rawCSVData = results.data;
+                        var headers = results.meta.fields;
+                        document.getElementById('fieldsContainer').innerHTML = "";
+                        var fname = fileInput.files[0].name.split('.')[0];
+                        document.getElementById('deName').value = fname.replace(/[^a-zA-Z0-9_]/g, '_');
+                        headers.forEach(function(h) {
+                            var type = "Text";
+                            if (h.toLowerCase().includes("date")) type = "Date";
+                            if (h.toLowerCase().includes("email")) type = "EmailAddress";
+                            if (h.toLowerCase().includes("number") || h.toLowerCase().includes("id")) type = "Number";
+                            addField(h, type);
+                        });
+                        showToast("Form filled from CSV!");
+                    }
+                }
+            });
+        }
+
+        function toggleSendable() {
+            var isSendable = document.getElementById('isSendable').value === "Yes";
+            var subKeyDropdowns = document.querySelectorAll('.isSubscriberKey');
+            subKeyDropdowns.forEach(function(dd) {
+                dd.disabled = !isSendable;
+                if (!isSendable) { dd.value = "N"; }
+            });
+        }
+
+        function toggleSubscriberKey(selectElement) {
+            if (selectElement.value === 'Y') {
+                var allSubKeys = document.querySelectorAll('.isSubscriberKey');
+                allSubKeys.forEach(function(el) {
+                    if (el !== selectElement) { el.value = 'N'; }
+                });
+            }
+        }
+
+        function addField(preName, preType) {
+            var fieldsContainer = document.getElementById('fieldsContainer');
+            var newFieldGroup = document.createElement('div');
+            newFieldGroup.className = 'field-group';
+            var nameVal = preName || "";
+            var typeVal = preType || "Text";
+            function sel(val, target) { return val === target ? "selected" : ""; }
+            var isSendable = document.getElementById('isSendable').value === "Yes";
+            var disabledState = isSendable ? "" : "disabled";
+
+            newFieldGroup.innerHTML = `
+            &lt;div class="form-group"&gt;&lt;label&gt;Field Name:&lt;/label&gt;&lt;input type="text" class="fieldName" value="\${nameVal}" required&gt;&lt;/div&gt;
+            &lt;div class="form-group"&gt;&lt;label&gt;Field Type:&lt;/label&gt;
+            &lt;select class="fieldType" required onchange="toggleFieldLength(this)"&gt;
+                &lt;option value="Text" \${sel(typeVal, 'Text')}&gt;Text&lt;/option&gt;
+                &lt;option value="Number" \${sel(typeVal, 'Number')}&gt;Number&lt;/option&gt;
+                &lt;option value="EmailAddress" \${sel(typeVal, 'EmailAddress')}&gt;Email Address&lt;/option&gt;
+                &lt;option value="Date" \${sel(typeVal, 'Date')}&gt;Date&lt;/option&gt;
+                &lt;option value="Boolean" \${sel(typeVal, 'Boolean')}&gt;Boolean&lt;/option&gt;
+                &lt;option value="Phone" \${sel(typeVal, 'Phone')}&gt;Phone&lt;/option&gt;
+                &lt;option value="Decimal" \${sel(typeVal, 'Decimal')}&gt;Decimal&lt;/option&gt;
+            &lt;/select&gt;&lt;/div&gt;
+            &lt;div class="form-group"&gt;&lt;label&gt;Field Length:&lt;/label&gt;&lt;input type="number" class="fieldLength" value="50" required min="0"&gt;&lt;/div&gt;
+            &lt;div class="form-group decimal-length-group" style="display: none;"&gt;&lt;label&gt;Decimal Length:&lt;/label&gt;&lt;input type="number" class="decimalLength" min="0"&gt;&lt;/div&gt;
+            &lt;div class="form-group"&gt;&lt;label&gt;Is Primary Key:&lt;/label&gt;&lt;select class="isPrimaryKey" required onchange="toggleIsRequired(this)"&gt;&lt;option value="N"&gt;No&lt;/option&gt;&lt;option value="Y"&gt;Yes&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+            &lt;div class="form-group"&gt;&lt;label&gt;Is Required:&lt;/label&gt;&lt;select class="isRequired" required&gt;&lt;option value="N"&gt;No&lt;/option&gt;&lt;option value="Y"&gt;Yes&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+            &lt;div class="form-group"&gt;&lt;label&gt;Is Subscriber Key:&lt;/label&gt;&lt;select class="isSubscriberKey" onchange="toggleSubscriberKey(this)" \${disabledState}&gt;&lt;option value="N"&gt;No&lt;/option&gt;&lt;option value="Y"&gt;Yes&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+            &lt;div class="form-group"&gt;&lt;label&gt;Default Value:&lt;/label&gt;&lt;input type="text" class="defaultValue"&gt;&lt;select class="defaultValueDropdown" style="display: none;"&gt;&lt;option value=""&gt;Null&lt;/option&gt;&lt;option value="True"&gt;True&lt;/option&gt;&lt;option value="False"&gt;False&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+            &lt;button type="button" class="remove-field" onclick="removeField(this)"&gt;Remove Field&lt;/button&gt;`;
+            
+            fieldsContainer.appendChild(newFieldGroup);
+            var select = newFieldGroup.querySelector('.fieldType');
+            toggleFieldLength(select);
+        }
+
+        function removeField(button) { button.parentElement.remove(); }
+
+        function toggleFieldLength(selectElement) {
+            var parent = selectElement.parentElement.parentElement;
+            var lenInput = parent.querySelector('.fieldLength');
+            var decInput = parent.querySelector('.decimalLength');
+            var defInput = parent.querySelector('.defaultValue');
+            var defDrop = parent.querySelector('.defaultValueDropdown');
+            var val = selectElement.value;
+            lenInput.disabled = false;
+            decInput.parentElement.style.display = 'none';
+            defInput.disabled = false;
+            defInput.style.display = 'block';
+            defDrop.style.display = 'none';
+            if (val === 'Decimal') {
+                decInput.parentElement.style.display = 'flex';
+                decInput.required = true;
+            } else {
+                decInput.required = false;
+                if (val === 'Boolean') {
+                    lenInput.disabled = true;
+                    lenInput.value = '';
+                    defInput.style.display = 'none';
+                    defDrop.style.display = 'block';
+                } else if (val !== 'Text') {
+                    lenInput.disabled = true;
+                    lenInput.value = '';
+                }
+            }
+            if (val === 'Date' || val === 'Phone' || val === 'EmailAddress') {
+                defInput.disabled = true;
+                defInput.value = "";
+            }
+        }
+
+        function toggleIsRequired(selectElement) {
+            var reqSelect = selectElement.parentElement.parentElement.querySelector('.isRequired');
+            if (selectElement.value === 'Y') {
+                reqSelect.value = 'Y';
+                reqSelect.disabled = true;
+            } else {
+                reqSelect.disabled = false;
+            }
+        }
+
+        document.getElementById('deForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            var deName = document.getElementById('deName').value;
+            fetch(window.location.href, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: new URLSearchParams({ 'deName': deName })
+            }).then(response =&gt; response.text()).then(data =&gt; {
+                if (data.includes("true")) {
+                    showToast("DE Name already exists.");
+                } else {
+                    createDataExtension();
+                }
+            });
+        });
+
+        function createDataExtension() {
+            var deName = document.getElementById('deName').value;
+            var deDesc = document.getElementById('deDescription').value;
+            var isSendable = document.getElementById('isSendable').value;
+            var fields = [];
+            var sendableFieldName = "";
+            var sendableFieldType = "";
+            var fieldGroups = document.querySelectorAll('.field-group');
+
+            fieldGroups.forEach(function(group) {
+                var fName = group.querySelector('.fieldName').value;
+                var fType = group.querySelector('.fieldType').value;
+                var fLen = group.querySelector('.fieldLength').value;
+                var fDec = group.querySelector('.decimalLength') ? group.querySelector('.decimalLength').value : null;
+                var fPK = group.querySelector('.isPrimaryKey').value;
+                var fReq = group.querySelector('.isRequired').value;
+                var fDef = (fType === 'Boolean') ? group.querySelector('.defaultValueDropdown').value : group.querySelector('.defaultValue').value;
+                var fIsSubKey = group.querySelector('.isSubscriberKey').value;
+
+                if (fIsSubKey === 'Y') {
+                    sendableFieldName = fName;
+                    sendableFieldType = fType;
+                }
+
+                var obj = {
+                    "Name": fName, "FieldType": fType,
+                    "IsPrimaryKey": (fPK === 'Y'), "IsRequired": (fReq === 'Y'),
+                    "DefaultValue": fDef
+                };
+                if (fType === 'Text') obj.MaxLength = parseInt(fLen);
+                if (fType === 'Decimal') {
+                    obj.MaxLength = parseInt(fLen);
+                    obj.Scale = parseInt(fDec);
+                }
+                fields.push(obj);
+            });
+
+            var deObj = {
+                "Name": deName, "CustomerKey": deName, "Description": deDesc,
+                "Fields": fields, "IsSendable": (isSendable === 'Yes'), "IsTestable": false
+            };
+
+            if (isSendable === 'Yes') {
+                if (sendableFieldName === "") {
+                    showToast("Error: Sendable DEs must have one field marked as Subscriber Key.");
+                    return;
+                }
+                deObj.SendableInfo = {
+                    "Field": { "Name": sendableFieldName, "FieldType": sendableFieldType },
+                    "RelatesOn": "Subscriber Key"
+                };
+            }
+
+            var payload = { action: "create", deDefinition: deObj };
+
+            fetch(window.location.href, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            }).then(r =&gt; r.text()).then(text =&gt; {
+                var match = text.match(/###JSON_START###([\s\S]*?)###JSON_END###/);
+                if (match && match[1]) {
+                    var res = JSON.parse(match[1]);
+                    if (res.status === "Success") {
+                        showToast("DE Created Successfully!");
+                        document.getElementById('csvBox').style.display = 'none';
+                        document.getElementById('deForm').style.display = 'none';
+                        document.getElementById('importSection').style.display = 'block';
+                    } else {
+                        showToast("Error: " + res.message);
+                    }
+                } else {
+                    showToast("Server Error");
+                }
+            });
+        }
+
+        async function importData() {
+            var btn = document.getElementById('btnImport');
+            var deName = document.getElementById('deName').value;
+            if (!rawCSVData.length) { showToast("No CSV data to import."); return; }
+            btn.disabled = true;
+            var chunkSize = 200;
+            var totalRows = rawCSVData.length;
+            var totalImported = 0;
+
+            for (let i = 0; i &lt; totalRows; i += chunkSize) {
+                var chunk = rawCSVData.slice(i, i + chunkSize);
+                var currentEnd = Math.min(i + chunkSize, totalRows);
+                btn.innerText = \`Importing rows \${i + 1} to \${currentEnd} of \${totalRows}...\`;
+                var payload = { action: "import", deName: deName, dataRows: chunk };
+                try {
+                    var response = await fetch(window.location.href, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                    var text = await response.text();
+                    var match = text.match(/###JSON_START###([\s\S]*?)###JSON_END###/);
+                    if (match && match[1]) {
+                        var res = JSON.parse(match[1]);
+                        if (res.status === "Success") {
+                            var countMatch = res.message.match(/Imported (\d+) rows/);
+                            if (countMatch) totalImported += parseInt(countMatch[1]);
+                        } else {
+                            console.error("Batch Error: " + res.message);
+                        }
+                    }
+                } catch (err) {
+                    console.error("Network Error: " + err);
+                }
+            }
+            btn.innerText = "Import Complete!";
+            showToast(\`Successfully imported \${totalImported} rows.\`);
+            setTimeout(function() { location.reload(); }, 3000);
+        }
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+&lt;script runat="server"&gt;
+    }
+&lt;/script&gt;</code></pre>
+            </div>
+        </div>
+
+        <div class="card" style="margin-bottom: 3rem;">
+            <h3 style="margin-bottom: 0.5rem; font-size: 1.8rem; color: var(--sf-dark);">Suparno Hours Logger & Master Portal</h3>
+            <p style="color: var(--text-muted); margin-bottom: 1.5rem;">A comprehensive suite combining an AMPScript/SSJS backend with a Tailwind CSS frontend. Log, track, and analyze team development hours against JIRA tickets.</p>
+            
+            <div class="code-window">
+                <div class="code-header">
+                    <span class="code-lang">1. Calendar Logging UI (AMPScript / HTML)</span>
+                    <button class="copy-btn" onclick="copyCode(this)"><svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg> Copy Code</button>
+                </div>
+                <pre><code>%%[
+VAR @author, @jiraId, @jiraSubType, @selectedDate, @hoursLog, @comment, @insertStatus, @jsonPayload
+
+SET @author = RequestParameter("author")
+SET @jiraId = RequestParameter("jiraId")
+SET @jiraSubType = RequestParameter("jiraSubType")
+SET @selectedDate = RequestParameter("selectedDate")
+SET @hoursLog = RequestParameter("hoursLog")
+SET @comment = RequestParameter("comment")
+
+IF NOT EMPTY(@author) AND NOT EMPTY(@jiraId) AND NOT EMPTY(@jiraSubType) AND NOT EMPTY(@selectedDate) AND NOT EMPTY(@hoursLog) AND NOT EMPTY(@comment) THEN
+  SET @insertStatus = InsertDE("HoursLogger",
+    "Author", @author,
+    "JIRA Id", @jiraId,
+    "JIRA SubType", @jiraSubType,
+    "Date", @selectedDate,
+    "Hours Log", @hoursLog,
+    "Comment", @comment
+  )
+ENDIF
+]%%
+&lt;script runat="server"&gt;
+    Platform.Load("Core", "1");
+    var jiraCache = {};
+    // Demo variables to protect sensitive data
+    var authors = [
+        "Developer 1", "Developer 2", "Developer 3", 
+        "Developer 4", "Developer 5", "Developer 6", "Suparno Pal"
+    ];
+    
+    try {
+        for(var k in authors) {
+            var auth = authors[k];
+            var rows = Platform.Function.LookupOrderedRows("HoursLogger", 15, "Date Desc", "Author", auth);
+            
+            if(rows && rows.length &gt; 0) {
+                for(var i=0; i &lt; rows.length; i++) {
+                    var jid = rows[i]["JIRA Id"];
+                    if(jid) {
+                         jiraCache[jid] = {
+                            "Author": rows[i]["Author"],
+                            "SubType": rows[i]["JIRA SubType"],
+                            "Comment": rows[i]["Comment"],
+                            "Hours": rows[i]["Hours Log"]
+                        };
+                    }
+                }
+            }
+        }
+    } catch (e) { }
+    
+    var jsonString = Platform.Function.Stringify(jiraCache);
+    Variable.SetValue("@jsonPayload", jsonString);
+&lt;/script&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8" /&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"/&gt;
+  &lt;title&gt;JIRA Hours Logger&lt;/title&gt;
+  &lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
+  &lt;style&gt;
+    :root { --primary-color: #0d9488; --secondary-color: #115e59; }
+    .calendar-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+    .calendar-day { display: flex; flex-direction: column; justify-content: center; align-items: center; height: 80px; cursor: pointer; transition: all 0.2s; font-weight: 500; border-radius: 0.5rem; color: var(--secondary-color); position: relative; padding: 4px; }
+    .calendar-day:hover:not(.empty-day):not(.header-day) { background-color: var(--primary-color); color: white; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1); }
+    .current-day { background-color: var(--primary-color) !important; color: white !important; font-weight: 700; }
+    .modal-backdrop { background-color: rgba(0, 0, 0, 0.7); transition: opacity 0.3s ease-in-out; }
+    input:focus, select:focus, textarea:focus { border-color: var(--primary-color) !important; box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.4) !important; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body class="bg-gray-50 min-h-screen font-sans p-4 sm:p-8"&gt;
+  &lt;div class="max-w-4xl mx-auto bg-white p-6 sm:p-10 rounded-xl shadow-2xl border-t-8 border-teal-600"&gt;
+    &lt;h1 class="text-4xl font-extrabold text-teal-800 mb-2"&gt;Hours Log Calendar&lt;/h1&gt;
+    &lt;p class="text-gray-500 mb-6"&gt;Select a date to log your JIRA hours.&lt;/p&gt;
+
+    &lt;div class="flex justify-between items-center mb-6"&gt;
+      &lt;button id="prevMonth" class="text-3xl font-bold text-teal-600 hover:bg-gray-100 p-2 rounded-full transition" aria-label="Previous Month"&gt;&amp;lt;&lt;/button&gt;
+      &lt;h2 id="monthYearDisplay" class="text-2xl font-bold text-gray-700"&gt;&lt;/h2&gt;
+      &lt;button id="nextMonth" class="text-3xl font-bold text-teal-600 hover:bg-gray-100 p-2 rounded-full transition" aria-label="Next Month"&gt;&amp;gt;&lt;/button&gt;
+    &lt;/div&gt;
+
+    &lt;div id="calendar" class="calendar-grid text-sm"&gt;
+      &lt;div class="calendar-day header-day font-bold text-gray-400"&gt;Sun&lt;/div&gt;
+      &lt;div class="calendar-day header-day font-bold text-gray-400"&gt;Mon&lt;/div&gt;
+      &lt;div class="calendar-day header-day font-bold text-gray-400"&gt;Tue&lt;/div&gt;
+      &lt;div class="calendar-day header-day font-bold text-gray-400"&gt;Wed&lt;/div&gt;
+      &lt;div class="calendar-day header-day font-bold text-gray-400"&gt;Thu&lt;/div&gt;
+      &lt;div class="calendar-day header-day font-bold text-gray-400"&gt;Fri&lt;/div&gt;
+      &lt;div class="calendar-day header-day font-bold text-gray-400"&gt;Sat&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div id="logHoursModal" class="fixed inset-0 z-50 hidden modal-backdrop items-center justify-center p-4"&gt;
+    &lt;div class="bg-white rounded-xl overflow-hidden shadow-2xl transform transition-all sm:max-w-lg sm:w-full w-full"&gt;
+      &lt;div class="flex justify-between items-center p-4 border-b"&gt;
+        &lt;h3 class="text-xl font-bold text-teal-700"&gt;Log Hours for &lt;span id="selectedDateDisplay" class="text-teal-500"&gt;&lt;/span&gt;&lt;/h3&gt;
+        &lt;button onclick="closeModal()" class="text-gray-500 hover:text-red-600 text-xl font-bold"&gt;&amp;times;&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;form method="post" id="hoursForm" class="p-6 space-y-4"&gt;
+        &lt;input type="hidden" name="selectedDate" id="selectedDateHidden" /&gt;
+        &lt;div&gt;
+          &lt;label class="block font-medium text-gray-700"&gt;Author&lt;/label&gt;
+          &lt;select name="author" id="authorField" required class="border rounded px-3 py-2 w-full"&gt;
+            &lt;option value=""&gt;Select&lt;/option&gt;
+            &lt;option&gt;Developer 1&lt;/option&gt;
+            &lt;option&gt;Developer 2&lt;/option&gt;
+            &lt;option&gt;Developer 3&lt;/option&gt;
+            &lt;option&gt;Developer 4&lt;/option&gt;
+            &lt;option&gt;Developer 5&lt;/option&gt;
+            &lt;option&gt;Developer 6&lt;/option&gt;
+            &lt;option&gt;Suparno Pal&lt;/option&gt;
+          &lt;/select&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label class="block font-medium text-gray-700"&gt;JIRA Id&lt;/label&gt;
+          &lt;input type="text" name="jiraId" id="jiraIdField" required class="border rounded px-3 py-2 w-full" placeholder="Type ID and press Enter..." /&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label class="block font-medium text-gray-700"&gt;JIRA SubType&lt;/label&gt;
+          &lt;select name="jiraSubType" id="jiraSubTypeField" required class="border rounded px-3 py-2 w-full"&gt;
+            &lt;option value=""&gt;Select&lt;/option&gt;
+            &lt;option&gt;Development&lt;/option&gt;
+            &lt;option&gt;PlAAyground&lt;/option&gt;
+            &lt;option&gt;Platform Monitoring&lt;/option&gt;
+            &lt;option&gt;SFMC PMO&lt;/option&gt;
+            &lt;option&gt;Support - Incident&lt;/option&gt;
+            &lt;option&gt;Support - Service request&lt;/option&gt;
+            &lt;option&gt;Not Applicable&lt;/option&gt;
+          &lt;/select&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label class="block font-medium text-gray-700"&gt;Hours Log&lt;/label&gt;
+          &lt;input type="decimal" name="hoursLog" id="hoursLogField" required class="border rounded px-3 py-2 w-full" /&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label class="block font-medium text-gray-700"&gt;Comment&lt;/label&gt;
+          &lt;textarea name="comment" id="commentField" required class="border rounded px-3 py-2 w-full"&gt;&lt;/textarea&gt;
+        &lt;/div&gt;
+        &lt;button type="submit" class="bg-teal-600 text-white px-4 py-2 rounded hover:bg-teal-700"&gt;Submit&lt;/button&gt;
+      &lt;/form&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  %%[IF @insertStatus == 1 THEN]%%
+  &lt;div class="fixed bottom-4 right-4 bg-green-600 text-white px-4 py-2 rounded shadow-lg font-semibold"&gt;
+    ✅ Hours logged successfully!
+  &lt;/div&gt;
+  %%[ENDIF]%%
+
+  &lt;script&gt;
+    const calendarElement = document.getElementById('calendar');
+    const monthYearDisplay = document.getElementById('monthYearDisplay');
+    const modal = document.getElementById('logHoursModal');
+    const selectedDateDisplay = document.getElementById('selectedDateDisplay');
+    const selectedDateHidden = document.getElementById('selectedDateHidden');
+
+    const jiraIdInput = document.getElementById('jiraIdField');
+    const authorSelect = document.getElementById('authorField');
+    const subTypeSelect = document.getElementById('jiraSubTypeField');
+    const hoursInput = document.getElementById('hoursLogField');
+    const commentInput = document.getElementById('commentField');
+
+    const historicalData = %%=v(@jsonPayload)=%% || {};
+
+    function populateFields() {
+      const val = jiraIdInput.value.trim();
+      if(historicalData[val]) {
+        const record = historicalData[val];
+        if(record.Author) authorSelect.value = record.Author;
+        if(record.SubType) subTypeSelect.value = record.SubType;
+        if(record.Hours) hoursInput.value = record.Hours;
+        if(record.Comment) commentInput.value = record.Comment;
+        jiraIdInput.style.borderColor = "#0d9488";
+        hoursInput.focus();
+      }
+    }
+
+    jiraIdInput.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter') {
+        e.preventDefault(); 
+        populateFields();   
+      }
+    });
+
+    jiraIdInput.addEventListener('blur', function() { populateFields(); });
+
+    let currentDate = new Date();
+
+    function renderCalendar() {
+      calendarElement.innerHTML = `
+        &lt;div class="calendar-day header-day font-bold text-gray-400"&gt;Sun&lt;/div&gt;
+        &lt;div class="calendar-day header-day font-bold text-gray-400"&gt;Mon&lt;/div&gt;
+        &lt;div class="calendar-day header-day font-bold text-gray-400"&gt;Tue&lt;/div&gt;
+        &lt;div class="calendar-day header-day font-bold text-gray-400"&gt;Wed&lt;/div&gt;
+        &lt;div class="calendar-day header-day font-bold text-gray-400"&gt;Thu&lt;/div&gt;
+        &lt;div class="calendar-day header-day font-bold text-gray-400"&gt;Fri&lt;/div&gt;
+        &lt;div class="calendar-day header-day font-bold text-gray-400"&gt;Sat&lt;/div&gt;
+      `;
+
+      const year = currentDate.getFullYear();
+      const month = currentDate.getMonth();
+      const today = new Date();
+
+      const firstDayOfMonth = new Date(year, month, 1).getDay();
+      const daysInMonth = new Date(year, month + 1, 0).getDate();
+
+      monthYearDisplay.textContent = currentDate.toLocaleString('default', { month: 'long', year: 'numeric' });
+
+      for (let i = 0; i &lt; firstDayOfMonth; i++) {
+        const day = document.createElement('div');
+        day.className = 'calendar-day empty-day bg-gray-100/50 text-gray-300 cursor-default';
+        day.textContent = '';
+        calendarElement.appendChild(day);
+      }
+
+      for (let day = 1; day &lt;= daysInMonth; day++) {
+        const date = new Date(year, month, day);
+        const dayElement = document.createElement('div');
+        dayElement.className = 'calendar-day bg-gray-100 hover:shadow-md';
+        dayElement.textContent = day;
+
+        if (day === today.getDate() && month === today.getMonth() && year === today.getFullYear()) {
+          dayElement.classList.add('current-day');
+        }
+
+        dayElement.onclick = () =&gt; {
+          const formattedDate = \`\${String(month + 1).padStart(2, '0')}/\${String(day).padStart(2, '0')}/\${year}\`;
+          selectedDateHidden.value = formattedDate;
+          selectedDateDisplay.textContent = date.toDateString();
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+          
+          jiraIdInput.value = '';
+          hoursInput.value = '';
+          commentInput.value = '';
+          jiraIdInput.style.borderColor = ''; 
+          authorSelect.value = "";
+          subTypeSelect.value = "";
+        };
+
+        calendarElement.appendChild(dayElement);
+      }
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('prevMonth').onclick = () =&gt; {
+      currentDate.setMonth(currentDate.getMonth() - 1);
+      renderCalendar();
+    };
+
+    document.getElementById('nextMonth').onclick = () =&gt; {
+      currentDate.setMonth(currentDate.getMonth() + 1);
+      renderCalendar();
+    };
+
+    renderCalendar();
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+
+            <div class="code-window">
+                <div class="code-header">
+                    <span class="code-lang">2. Master Portal Tab Wrapper (HTML)</span>
+                    <button class="copy-btn" onclick="copyCode(this)"><svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg> Copy Code</button>
+                </div>
+                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8" /&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"/&gt;
+  &lt;title&gt;Suparno Hours Logger Portal&lt;/title&gt;
+  &lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
+  &lt;style&gt;
+    :root { --primary-color: #0d9488; --secondary-color: #115e59; }
+    .tab-button { padding: 0.5rem 1rem; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; font-weight: 600; color: white; background-color: #0d9488; transition: background-color 0.3s; }
+    .tab-button:hover { background-color: #0f766e; }
+    .tab-button.active { background-color: #115e59; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body class="bg-gray-50 min-h-screen font-sans"&gt;
+
+  %%[
+    VAR @user
+    SET @user = QueryParameter("user")
+    IF EMPTY(@user) THEN SET @user = "Guest" ENDIF
+  ]%%
+
+  &lt;div class="max-w-7xl mx-auto mt-8 bg-white shadow-xl rounded-xl border-t-8 border-teal-600"&gt;
+    &lt;div class="flex justify-between items-center px-6 py-4 border-b"&gt;
+      &lt;h1 class="text-3xl font-bold text-teal-700"&gt;🕒 Suparno Hours Logger Portal&lt;/h1&gt;
+      &lt;div class="flex items-center space-x-4"&gt;
+        &lt;span class="text-lg text-gray-600"&gt;👤 Welcome, &lt;strong class="text-teal-700"&gt;%%=v(@user)=%%&lt;/strong&gt;&lt;/span&gt;
+        &lt;a href="https://YOUR_DOMAIN.com/hoursloggerlogin" class="px-4 py-2 bg-red-500 text-white rounded-lg hover:bg-red-600 transition"&gt;🚪 Logout&lt;/a&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class="flex flex-wrap justify-center gap-2 mt-4 px-6 border-b border-gray-200"&gt;
+      &lt;button onclick="showTab('calendar')" id="calendarTab" class="tab-button active"&gt;📅 Hours Log Calendar&lt;/button&gt;
+      &lt;button onclick="showTab('report')" id="reportTab" class="tab-button"&gt;📊 Log Report&lt;/button&gt;
+      &lt;button onclick="showTab('analysis')" id="analysisTab" class="tab-button"&gt;📈 Analysis Dashboard&lt;/button&gt;
+    &lt;/div&gt;
+
+    &lt;div class="p-6"&gt;
+        &lt;div id="calendarContent"&gt;
+            &lt;iframe src="https://YOUR_DOMAIN.com/hourslogger" class="w-full h-[800px] rounded-lg border shadow-sm" frameborder="0"&gt;&lt;/iframe&gt;
+        &lt;/div&gt;
+        &lt;div id="reportContent" class="hidden"&gt;
+            &lt;iframe src="https://YOUR_DOMAIN.com/hoursloggerreport" class="w-full h-[800px] rounded-lg border shadow-sm" frameborder="0"&gt;&lt;/iframe&gt;
+        &lt;/div&gt;
+        &lt;div id="analysisContent" class="hidden"&gt;
+            &lt;iframe src="https://YOUR_DOMAIN.com/HoursLoggerAnalysis" class="w-full h-[800px] rounded-lg border shadow-sm" frameborder="0"&gt;&lt;/iframe&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;script&gt;
+    function showTab(tabName) {
+      document.getElementById('calendarContent').classList.add('hidden');
+      document.getElementById('reportContent').classList.add('hidden');
+      document.getElementById('analysisContent').classList.add('hidden');
+      
+      document.getElementById('calendarTab').classList.remove('active');
+      document.getElementById('reportTab').classList.remove('active');
+      document.getElementById('analysisTab').classList.remove('active');
+
+      if (tabName === 'calendar') {
+        document.getElementById('calendarContent').classList.remove('hidden');
+        document.getElementById('calendarTab').classList.add('active');
+      } else if (tabName === 'report') {
+        document.getElementById('reportContent').classList.remove('hidden');
+        document.getElementById('reportTab').classList.add('active');
+      } else if (tabName === 'analysis') {
+        document.getElementById('analysisContent').classList.remove('hidden');
+        document.getElementById('analysisTab').classList.add('active');
+      }
+    }
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+
+            <div class="code-window">
+                <div class="code-header">
+                    <span class="code-lang">3. Analytics Dashboard (HTML / JS / Chart.js)</span>
+                    <button class="copy-btn" onclick="copyCode(this)"><svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg> Copy Code</button>
+                </div>
+                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+&lt;meta charset="UTF-8" /&gt;
+&lt;title&gt;HoursLogger Analytics Dashboard&lt;/title&gt;
+&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
+&lt;script src="https://cdn.jsdelivr.net/npm/chart.js"&gt;&lt;/script&gt;
+&lt;style&gt;
+  :root { --primary-color: #0d9488; --secondary-color: #115e59; }
+  body { background-color: #f9fafb; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body class="p-6 font-sans text-gray-800"&gt;
+
+&lt;div class="max-w-7xl mx-auto space-y-6"&gt;
+  &lt;div class="bg-white p-6 rounded-xl shadow-md border-t-8 border-teal-600 flex flex-wrap justify-between items-center"&gt;
+    &lt;div&gt;
+      &lt;h1 class="text-3xl font-bold text-teal-800"&gt;Suparno Team Analytics&lt;/h1&gt;
+      &lt;p class="text-gray-500 text-sm mt-1"&gt;Filter by Author to see individual performance breakdowns.&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="flex gap-3 mt-4 md:mt-0"&gt;
+       &lt;button onclick="location.reload()" class="bg-gray-100 text-gray-600 px-4 py-2 rounded hover:bg-gray-200 transition text-sm font-medium"&gt;Refresh Data&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class="bg-white p-4 rounded-xl shadow-sm flex flex-wrap gap-4 items-center border border-gray-100"&gt;
+    &lt;div class="flex items-center gap-2"&gt;
+      &lt;span class="font-semibold text-gray-700"&gt;Filters:&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;select id="authorFilter" class="border border-gray-300 rounded-md px-3 py-2 bg-gray-50 text-sm focus:ring-2 focus:ring-teal-500 outline-none min-w-[150px]"&gt;
+      &lt;option value="All"&gt;All Authors&lt;/option&gt;
+    &lt;/select&gt;
+    &lt;select id="yearFilter" class="border border-gray-300 rounded-md px-3 py-2 bg-gray-50 text-sm focus:ring-2 focus:ring-teal-500 outline-none"&gt;
+      &lt;option value="All"&gt;All Years&lt;/option&gt;
+      &lt;option value="2024"&gt;2024&lt;/option&gt;
+      &lt;option value="2025"&gt;2025&lt;/option&gt;
+      &lt;option value="2026"&gt;2026&lt;/option&gt;
+    &lt;/select&gt;
+    &lt;select id="monthFilter" class="border border-gray-300 rounded-md px-3 py-2 bg-gray-50 text-sm focus:ring-2 focus:ring-teal-500 outline-none"&gt;
+      &lt;option value="All"&gt;All Months&lt;/option&gt;
+      &lt;option value="01"&gt;January&lt;/option&gt;
+      &lt;option value="02"&gt;February&lt;/option&gt;
+      &lt;option value="03"&gt;March&lt;/option&gt;
+      &lt;option value="04"&gt;April&lt;/option&gt;
+      &lt;option value="05"&gt;May&lt;/option&gt;
+      &lt;option value="06"&gt;June&lt;/option&gt;
+      &lt;option value="07"&gt;July&lt;/option&gt;
+      &lt;option value="08"&gt;August&lt;/option&gt;
+      &lt;option value="09"&gt;September&lt;/option&gt;
+      &lt;option value="10"&gt;October&lt;/option&gt;
+      &lt;option value="11"&gt;November&lt;/option&gt;
+      &lt;option value="12"&gt;December&lt;/option&gt;
+    &lt;/select&gt;
+  &lt;/div&gt;
+
+  &lt;div class="grid grid-cols-1 md:grid-cols-3 gap-6"&gt;
+    &lt;div class="bg-white p-6 rounded-xl shadow-md border-l-4 border-teal-500"&gt;
+      &lt;h3 class="text-gray-500 text-xs font-bold uppercase tracking-wider"&gt;Total Hours&lt;/h3&gt;
+      &lt;div class="flex items-baseline gap-2 mt-2"&gt;
+        &lt;p class="text-3xl font-bold text-gray-800" id="kpiTotalHours"&gt;0&lt;/p&gt;
+        &lt;span class="text-sm text-gray-400"&gt;hrs&lt;/span&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="bg-white p-6 rounded-xl shadow-md border-l-4 border-blue-500"&gt;
+      &lt;h3 class="text-gray-500 text-xs font-bold uppercase tracking-wider" id="kpiAuthorLabel"&gt;Top Contributor&lt;/h3&gt;
+      &lt;p class="text-2xl font-bold text-gray-800 mt-2 truncate" id="kpiTopAuthor"&gt;-&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="bg-white p-6 rounded-xl shadow-md border-l-4 border-purple-500"&gt;
+      &lt;h3 class="text-gray-500 text-xs font-bold uppercase tracking-wider"&gt;Peak Month&lt;/h3&gt;
+      &lt;p class="text-2xl font-bold text-gray-800 mt-2" id="kpiTopMonth"&gt;-&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class="grid grid-cols-1 lg:grid-cols-2 gap-6"&gt;
+    &lt;div class="bg-white p-6 rounded-xl shadow-md flex flex-col"&gt;
+      &lt;h3 class="text-lg font-bold text-gray-700 mb-4 flex items-center gap-2"&gt;&lt;span class="w-2 h-6 bg-teal-500 rounded-sm"&gt;&lt;/span&gt; Work Type Distribution&lt;/h3&gt;
+      &lt;div class="relative h-64 w-full flex-grow"&gt;&lt;canvas id="typeChart"&gt;&lt;/canvas&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="bg-white p-6 rounded-xl shadow-md flex flex-col"&gt;
+      &lt;h3 class="text-lg font-bold text-gray-700 mb-4 flex items-center gap-2"&gt;&lt;span class="w-2 h-6 bg-blue-500 rounded-sm"&gt;&lt;/span&gt; Hours Trend&lt;/h3&gt;
+      &lt;div class="relative h-64 w-full flex-grow"&gt;&lt;canvas id="trendChart"&gt;&lt;/canvas&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class="bg-white p-6 rounded-xl shadow-md"&gt;
+    &lt;h3 class="text-lg font-bold text-gray-700 mb-4 flex items-center gap-2"&gt;&lt;span class="w-2 h-6 bg-purple-500 rounded-sm"&gt;&lt;/span&gt; Author Comparison&lt;/h3&gt;
+    &lt;div class="relative h-72 w-full"&gt;&lt;canvas id="authorChart"&gt;&lt;/canvas&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+  const rawData = [
+    %%[
+      SET @rows = LookupRows("HoursLogger", "Display_Flag", "1")
+      SET @rowCount = RowCount(@rows)
+      IF @rowCount &gt; 0 THEN
+        FOR @i = 1 TO @rowCount DO
+          SET @row = Row(@rows, @i)
+          SET @Author = Field(@row, "Author")
+          IF Empty(@Author) THEN SET @Author = "Unknown" ENDIF
+          SET @SubType = Field(@row, "JIRA SubType")
+          IF Empty(@SubType) THEN SET @SubType = "Other" ENDIF
+          SET @DateVal = Field(@row, "Date")
+          SET @DateStr = FormatDate(@DateVal, "yyyy-MM-dd")
+          SET @Hours = Field(@row, "Hours Log")
+          IF Empty(@Hours) THEN SET @Hours = 0 ENDIF
+          ]%%
+          { "author": "%%=v(@Author)=%%", "subType": "%%=v(@SubType)=%%", "date": "%%=v(@DateStr)=%%", "hours": %%=v(@Hours)=%% }%%[ IF @i &lt; @rowCount THEN ]%%,%%[ ENDIF ]%%
+          %%[
+        NEXT @i
+      ENDIF
+    ]%%
+  ];
+
+  let authorChartInstance = null;
+  let typeChartInstance = null;
+  let trendChartInstance = null;
+  const mixColors = ['#0d9488', '#f59e0b', '#3b82f6', '#8b5cf6', '#ef4444', '#10b981', '#6366f1', '#ec4899'];
+
+  document.addEventListener('DOMContentLoaded', () =&gt; {
+    populateAuthorDropdown();
+    updateDashboard();
+    document.getElementById('authorFilter').addEventListener('change', updateDashboard);
+    document.getElementById('yearFilter').addEventListener('change', updateDashboard);
+    document.getElementById('monthFilter').addEventListener('change', updateDashboard);
+  });
+
+  function populateAuthorDropdown() {
+    const authors = [...new Set(rawData.map(item =&gt; item.author))].sort();
+    const select = document.getElementById('authorFilter');
+    authors.forEach(auth =&gt; {
+      const option = document.createElement('option');
+      option.value = auth;
+      option.text = auth;
+      select.appendChild(option);
+    });
+  }
+
+  function updateDashboard() {
+    const authorVal = document.getElementById('authorFilter').value;
+    const yearVal = document.getElementById('yearFilter').value;
+    const monthVal = document.getElementById('monthFilter').value;
+
+    const filteredData = rawData.filter(item =&gt; {
+      const d = new Date(item.date);
+      const itemYear = d.getFullYear().toString();
+      const itemMonth = (d.getMonth() + 1).toString().padStart(2, '0');
+      const authorMatch = (authorVal === 'All') || (item.author === authorVal);
+      const yearMatch = (yearVal === 'All') || (itemYear === yearVal);
+      const monthMatch = (monthVal === 'All') || (itemMonth === monthVal);
+      return authorMatch && yearMatch && monthMatch;
+    });
+
+    let totalHours = 0;
+    const authorStats = {};
+    const typeStats = {};
+    const trendStats = {};
+
+    filteredData.forEach(d =&gt; {
+      const h = parseFloat(d.hours) || 0;
+      totalHours += h;
+      authorStats[d.author] = (authorStats[d.author] || 0) + h;
+      typeStats[d.subType] = (typeStats[d.subType] || 0) + h;
+      const monthKey = d.date.substring(0, 7); 
+      trendStats[monthKey] = (trendStats[monthKey] || 0) + h;
+    });
+
+    document.getElementById('kpiTotalHours').innerText = totalHours.toFixed(1);
+
+    if (authorVal !== 'All') {
+        document.getElementById('kpiAuthorLabel').innerText = "Selected Author";
+        document.getElementById('kpiTopAuthor').innerText = authorVal;
+    } else {
+        document.getElementById('kpiAuthorLabel').innerText = "Top Contributor";
+        let topAuth = '-'; let max = -1;
+        for (const [k, v] of Object.entries(authorStats)) { if (v &gt; max) { max = v; topAuth = k; } }
+        document.getElementById('kpiTopAuthor').innerText = topAuth;
+    }
+
+    let topMonth = '-'; let maxM = -1;
+    for (const [k, v] of Object.entries(trendStats)) { if (v &gt; maxM) { maxM = v; topMonth = k; } }
+    document.getElementById('kpiTopMonth').innerText = topMonth;
+
+    renderTypeChart(typeStats);
+    renderTrendChart(trendStats);
+    renderAuthorChart(authorStats);
+  }
+
+  function renderTypeChart(dataObj) {
+    const ctx = document.getElementById('typeChart').getContext('2d');
+    if (typeChartInstance) typeChartInstance.destroy();
+    typeChartInstance = new Chart(ctx, {
+      type: 'doughnut',
+      data: { labels: Object.keys(dataObj), datasets: [{ data: Object.values(dataObj), backgroundColor: mixColors, borderWidth: 1 }] },
+      options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'right', labels: { boxWidth: 12 } } } }
+    });
+  }
+
+  function renderTrendChart(dataObj) {
+    const ctx = document.getElementById('trendChart').getContext('2d');
+    const sortedKeys = Object.keys(dataObj).sort();
+    if (trendChartInstance) trendChartInstance.destroy();
+    trendChartInstance = new Chart(ctx, {
+      type: 'line',
+      data: { labels: sortedKeys, datasets: [{ label: 'Hours', data: sortedKeys.map(k =&gt; dataObj[k]), borderColor: '#3b82f6', backgroundColor: 'rgba(59, 130, 246, 0.1)', fill: true, tension: 0.3 }] },
+      options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } }
+    });
+  }
+
+  function renderAuthorChart(dataObj) {
+    const ctx = document.getElementById('authorChart').getContext('2d');
+    const sortedEntries = Object.entries(dataObj).sort((a,b) =&gt; b[1] - a[1]);
+    const labels = sortedEntries.map(e =&gt; e[0]);
+    const data = sortedEntries.map(e =&gt; e[1]);
+    if (authorChartInstance) authorChartInstance.destroy();
+    authorChartInstance = new Chart(ctx, {
+      type: 'bar',
+      data: { labels: labels, datasets: [{ label: 'Total Hours', data: data, backgroundColor: '#0d9488', borderRadius: 4 }] },
+      options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } }
+    });
+  }
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+
+            <div class="code-window">
+                <div class="code-header">
+                    <span class="code-lang">4. DataTable Reports & CSV Export (HTML/jQuery)</span>
+                    <button class="copy-btn" onclick="copyCode(this)"><svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg> Copy Code</button>
+                </div>
+                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+&lt;meta charset="UTF-8" /&gt;
+&lt;title&gt;HoursLogger Report&lt;/title&gt;
+&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
+&lt;link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" /&gt;
+&lt;script src="https://code.jquery.com/jquery-3.7.0.js"&gt;&lt;/script&gt;
+&lt;script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"&gt;&lt;/script&gt;
+&lt;style&gt;
+   :root { --primary-color: #0d9488; --secondary-color: #115e59; }
+   .dataTables_wrapper .dataTables_length select { padding: 4px 8px; border-radius: 6px; border: 1px solid #ccc; }
+   .dataTables_wrapper .dataTables_filter input { padding: 4px 8px; border-radius: 6px; border: 1px solid #ccc; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body class="bg-gray-50 p-6 font-sans"&gt;
+&lt;div class="max-w-7xl mx-auto bg-white p-6 rounded-xl shadow-xl border-t-8 border-teal-600"&gt;
+&lt;h1 class="text-3xl font-bold text-teal-800 mb-4"&gt;HoursLogger Report&lt;/h1&gt;
+&lt;div class="flex flex-wrap justify-between items-center mb-4 gap-4"&gt;
+&lt;div class="flex flex-wrap gap-4"&gt;
+&lt;select id="monthFilter" class="border border-gray-300 rounded px-3 py-2"&gt;
+    &lt;option value=""&gt;All Months&lt;/option&gt;&lt;option value="01"&gt;January&lt;/option&gt;&lt;option value="02"&gt;February&lt;/option&gt;
+    &lt;option value="03"&gt;March&lt;/option&gt;&lt;option value="04"&gt;April&lt;/option&gt;&lt;option value="05"&gt;May&lt;/option&gt;
+    &lt;option value="06"&gt;June&lt;/option&gt;&lt;option value="07"&gt;July&lt;/option&gt;&lt;option value="08"&gt;August&lt;/option&gt;
+    &lt;option value="09"&gt;September&lt;/option&gt;&lt;option value="10"&gt;October&lt;/option&gt;&lt;option value="11"&gt;November&lt;/option&gt;&lt;option value="12"&gt;December&lt;/option&gt;
+&lt;/select&gt;
+&lt;select id="yearFilter" class="border border-gray-300 rounded px-3 py-2"&gt;
+    &lt;option value=""&gt;All Years&lt;/option&gt;&lt;option value="2024"&gt;2024&lt;/option&gt;&lt;option value="2025"&gt;2025&lt;/option&gt;&lt;option value="2026"&gt;2026&lt;/option&gt;
+&lt;/select&gt;
+&lt;select id="authorFilter" class="border border-gray-300 rounded px-3 py-2"&gt;
+    &lt;option value=""&gt;All Authors&lt;/option&gt;
+    &lt;option value="Developer 1"&gt;Developer 1&lt;/option&gt;
+    &lt;option value="Developer 2"&gt;Developer 2&lt;/option&gt;
+    &lt;option value="Developer 3"&gt;Developer 3&lt;/option&gt;
+    &lt;option value="Developer 4"&gt;Developer 4&lt;/option&gt;
+    &lt;option value="Developer 5"&gt;Developer 5&lt;/option&gt;
+    &lt;option value="Developer 6"&gt;Developer 6&lt;/option&gt;
+    &lt;option value="Suparno Pal"&gt;Suparno Pal&lt;/option&gt;
+&lt;/select&gt;
+&lt;select id="subTypeFilter" class="border border-gray-300 rounded px-3 py-2"&gt;
+    &lt;option value=""&gt;All SubTypes&lt;/option&gt;&lt;option value="Development"&gt;Development&lt;/option&gt;&lt;option value="PlAAyground"&gt;PlAAyground&lt;/option&gt;
+    &lt;option value="Platform Monitoring"&gt;Platform Monitoring&lt;/option&gt;&lt;option value="SFMC PMO"&gt;SFMC PMO&lt;/option&gt;
+    &lt;option value="Support - Incident"&gt;Support - Incident&lt;/option&gt;&lt;option value="Support - Service request"&gt;Support - Service request&lt;/option&gt;
+&lt;/select&gt;
+&lt;select id="rowsPerPage" class="border border-gray-300 rounded px-3 py-2"&gt;
+    &lt;option value="50"&gt;50 rows&lt;/option&gt;&lt;option value="100"&gt;100 rows&lt;/option&gt;&lt;option value="200"&gt;200 rows&lt;/option&gt;&lt;option value="500"&gt;500 rows&lt;/option&gt;
+&lt;/select&gt;
+&lt;/div&gt;
+&lt;button id="downloadBtn" class="bg-teal-600 text-white px-6 py-2 rounded font-semibold hover:bg-teal-700"&gt;Download&lt;/button&gt;
+&lt;button id="reloadBtn" class="bg-gray-500 text-white px-6 py-2 rounded font-semibold hover:bg-gray-600"&gt;Reload&lt;/button&gt;
+&lt;/div&gt;
+&lt;div class="overflow-x-auto"&gt;
+&lt;table id="reportTable" class="display nowrap w-full text-sm"&gt;
+&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Author&lt;/th&gt;&lt;th&gt;JIRA Id&lt;/th&gt;&lt;th&gt;JIRA SubType&lt;/th&gt;&lt;th&gt;Date&lt;/th&gt;&lt;th&gt;Hours Log&lt;/th&gt;&lt;th&gt;Comment&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+&lt;tbody&gt;
+         %%[
+           SET @rows = LookupRows("HoursLogger", "Display_Flag", "1")
+           FOR @i = 1 TO RowCount(@rows) DO
+             SET @row = Row(@rows, @i)
+             SET @Author = Field(@row, "Author")
+             SET @JIRA_Id = Field(@row, "JIRA Id")
+             SET @JIRA_SubType = Field(@row, "JIRA SubType")
+             SET @Date = Field(@row, "Date")
+             SET @Hours_Log = Field(@row, "Hours Log")
+             SET @Comment = Field(@row, "Comment")
+         ]%%
+&lt;tr&gt;
+&lt;td&gt;\%\%=v(@Author)=\%\%&lt;/td&gt;
+&lt;td&gt;\%\%=v(@JIRA_Id)=\%\%&lt;/td&gt;
+&lt;td&gt;\%\%=v(@JIRA_SubType)=\%\%&lt;/td&gt;
+&lt;td&gt;\%\%=FormatDate(@Date, "yyyy-MM-dd")=\%\%&lt;/td&gt;
+&lt;td&gt;\%\%=v(@Hours_Log)=\%\%&lt;/td&gt;
+&lt;td&gt;\%\%=v(@Comment)=\%\%&lt;/td&gt;
+&lt;/tr&gt;
+         %%[ NEXT @i ]%%
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/div&gt;
+&lt;div class="mt-4 text-lg font-semibold text-teal-700"&gt;Total Hours (Current Page): &lt;span id="totalHours"&gt;0&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;script&gt;
+    $(document).ready(function () {
+      const table = $('#reportTable').DataTable({ pageLength: 50, lengthChange: false, responsive: true });
+
+      function applyFilters() {
+        const month = $('#monthFilter').val();
+        const year = $('#yearFilter').val();
+        const author = $('#authorFilter').val();
+        const subtype = $('#subTypeFilter').val();
+        table.column(0).search(author ? '^' + author + '$' : '', true, false);
+        table.column(2).search(subtype ? '^' + subtype + '$' : '', true, false);
+        let dateRegex = '';
+        if (year && month) { dateRegex = '^' + year + '-' + month; } 
+        else if (year) { dateRegex = '^' + year; } 
+        else if (month) { dateRegex = '\\d{4}-' + month + '-\\d{2}'; }
+        table.column(3).search(dateRegex, true, false).draw(); 
+        updateTotalHours();
+      }
+
+      $('#monthFilter, #yearFilter, #authorFilter, #subTypeFilter').on('change', applyFilters);
+
+      $('#rowsPerPage').on('change', function () {
+        const val = parseInt($(this).val());
+        table.page.len(val).draw();
+        updateTotalHours();
+      });
+
+      function updateTotalHours() {
+        let total = 0;
+        table.rows({ filter: 'applied', page: 'current' }).data().each(function (rowData) {
+          const hours = parseFloat(rowData[4]) || 0; 
+          total += hours;
+        });
+        $('#totalHours').text(total.toFixed(2));
+      }
+
+      updateTotalHours(); 
+      
+      $('#downloadBtn').on('click', function () {
+        const csv = [];
+        const headers = [];
+        $('#reportTable thead th').each(function () { headers.push($(this).text()); });
+        csv.push(headers.join(','));
+
+        table.rows({ filter: 'applied' }).data().each(function (rowData) {
+          const row = [];
+          for (let i = 0; i &lt; rowData.length; i++) {
+            row.push('"' + String(rowData[i]).replace(/"/g, '""') + '"');
+          }
+          csv.push(row.join(','));
+        });
+
+        const csvContent = csv.join('\n');
+        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(blob);
+        link.download = 'HoursLogger_Report.csv';
+        link.click();
+      });
+
+      $('#reloadBtn').on('click', function(){ location.reload(); });
+    });
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+        </div>
+
+        <h2 style="font-size: 2rem; margin-top: 5rem; margin-bottom: 1.5rem; color: var(--sf-blue); border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem;">
+            Essential Developer Snippets
+        </h2>
+
+        <div class="grid-2" style="margin-bottom: 3rem;">
+            <div class="card">
+                <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">The Ultimate SQL Dedup</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1rem; font-size: 0.9rem;">Remove duplicates based on a specific field (EmailAddress) while keeping the most recently added record.</p>
+                <div class="code-window" style="margin-bottom: 0;">
+                    <div class="code-header">
+                        <span class="code-lang">SQL</span>
+                        <button class="copy-btn" onclick="copyCode(this)"><svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg> Copy Code</button>
+                    </div>
+                    <pre><code>SELECT * FROM (
+  SELECT *, 
+  ROW_NUMBER() OVER(
+    PARTITION BY EmailAddress 
+    ORDER BY DateAdded DESC
+  ) as rn 
+  FROM Source_DE
+) x 
+WHERE x.rn = 1</code></pre>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">Clean Personalization</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1rem; font-size: 0.9rem;">Safely outputting a subscriber's First Name with ProperCase formatting and a default fallback if the field is empty.</p>
+                <div class="code-window" style="margin-bottom: 0;">
+                    <div class="code-header">
+                        <span class="code-lang">AMPScript</span>
+                        <button class="copy-btn" onclick="copyCode(this)"><svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg> Copy Code</button>
+                    </div>
+                    <pre><code>%%[
+VAR @firstName, @greeting
+SET @firstName = AttributeValue("FirstName")
+
+IF NOT EMPTY(@firstName) THEN
+  SET @greeting = ProperCase(@firstName)
+ELSE
+  SET @greeting = "Valued Customer"
+ENDIF
+]%%
+Hello %%=v(@greeting)=%%,</code></pre>
+                </div>
+            </div>
+        </div>
+<div class="grid-2" style="margin-bottom: 3rem;">
+            <div class="card">
+                <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">Identify Unengaged Subscribers</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1rem; font-size: 0.9rem;">A highly performant LEFT JOIN query to find users who have been sent an email but haven't opened or clicked in the last 30 days.</p>
+                <div class="code-window" style="margin-bottom: 0;">
+                    <div class="code-header">
+                        <span class="code-lang">SQL</span>
+                        <button class="copy-btn" onclick="copyCode(this)"><svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg> Copy Code</button>
+                    </div>
+                    <pre><code>SELECT s.SubscriberKey, s.EmailAddress
+FROM Target_Audience_DE s
+LEFT JOIN _Open o 
+  ON s.SubscriberKey = o.SubscriberKey 
+  AND o.EventDate > DATEADD(d, -30, GETDATE())
+LEFT JOIN _Click c 
+  ON s.SubscriberKey = c.SubscriberKey 
+  AND c.EventDate > DATEADD(d, -30, GETDATE())
+WHERE o.SubscriberKey IS NULL 
+  AND c.SubscriberKey IS NULL</code></pre>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">Secure CloudPage Parameters</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1rem; font-size: 0.9rem;">Never pass raw PII in URL strings. Use AES encryption in the email and decrypt it on the CloudPage using Key Management.</p>
+                <div class="code-window" style="margin-bottom: 0;">
+                    <div class="code-header">
+                        <span class="code-lang">AMPScript</span>
+                        <button class="copy-btn" onclick="copyCode(this)"><svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg> Copy Code</button>
+                    </div>
+                    <pre><code>%%[
+/* 1. In the Email */
+SET @email = emailaddr
+SET @encrypted = EncryptSymmetric(@email, 'AES', 'pw_key', @null, 'salt_key', @null, 'iv_key', @null)
+SET @url = Concat("https://my.cloudpage.com?e=", @encrypted)
+]%%
+
+&lt;!-- 2. On the CloudPage --&gt;
+%%[
+SET @param = RequestParameter("e")
+SET @decryptedEmail = DecryptSymmetric(@param, 'AES', 'pw_key', @null, 'salt_key', @null, 'iv_key', @null)
+]%%</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid-2" style="margin-bottom: 4rem;">
+            <div class="card">
+                <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">Robust LookupRows Loop</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1rem; font-size: 0.9rem;">The standard pattern for iterating through 1-to-Many relational data (like order history) with a graceful fallback if no records exist.</p>
+                <div class="code-window" style="margin-bottom: 0;">
+                    <div class="code-header">
+                        <span class="code-lang">AMPScript</span>
+                        <button class="copy-btn" onclick="copyCode(this)"><svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg> Copy Code</button>
+                    </div>
+                    <pre><code>%%[
+VAR @rows, @row, @rowCount, @i
+SET @rows = LookupRows("PurchaseHistory_DE", "SubscriberKey", _subscriberkey)
+SET @rowCount = rowcount(@rows)
+
+IF @rowCount > 0 THEN
+  FOR @i = 1 TO @rowCount DO
+    SET @row = row(@rows, @i)
+    SET @product = field(@row, "ProductName")
+    ]%%
+    &lt;li&gt;Product: %%=v(@product)=%%&lt;/li&gt;
+    %%[
+  NEXT @i
+ELSE
+]%%
+  &lt;p&gt;No past purchases found.&lt;/p&gt;
+%%[ ENDIF ]%%</code></pre>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">Inject into Journey via SSJS</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1rem; font-size: 0.9rem;">Trigger a Journey Builder API Entry Event directly from a CloudPage form submission using SSJS and the REST API.</p>
+                <div class="code-window" style="margin-bottom: 0;">
+                    <div class="code-header">
+                        <span class="code-lang">SSJS / REST API</span>
+                        <button class="copy-btn" onclick="copyCode(this)"><svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg> Copy Code</button>
+                    </div>
+                    <pre><code>&lt;script runat="server"&gt;
+Platform.Load("core", "1");
+var EventDefinitionKey = "APIEvent-XXXX-XXXX-XXXX";
+var payload = {
+    "ContactKey": "SUPARNO-001",
+    "EventDefinitionKey": EventDefinitionKey,
+    "Data": {
+        "EmailAddress": "test@example.com",
+        "Source": "CloudPage"
+    }
+};
+
+var req = new Script.Util.HttpRequest("https://YOUR_SUBDOMAIN.rest.marketingcloudapis.com/interaction/v1/events");
+req.emptyContentHandling = 0;
+req.retries = 1;
+req.continueOnError = true;
+req.contentType = "application/json";
+req.method = "POST";
+req.setHeader("Authorization", "Bearer YOUR_ACCESS_TOKEN");
+req.postData = Stringify(payload);
+
+var resp = req.send();
+&lt;/script&gt;</code></pre>
+                </div>
+            </div>
+        </div>
+        
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Suparno. All rights reserved.</p>
+            <p>Enterprise <span class="sf-blue">Salesforce Marketing Cloud</span> Consultant</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function copyCode(buttonElement) {
+            const codeWindow = buttonElement.closest('.code-window');
+            const codeBlock = codeWindow.querySelector('code');
+            const codeText = codeBlock.innerText;
+
+            navigator.clipboard.writeText(codeText).then(() => {
+                const originalHTML = buttonElement.innerHTML;
+                
+                buttonElement.innerHTML = '<svg viewBox="0 0 24 24" style="fill:#22c55e;"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Copied!';
+                buttonElement.style.color = "#22c55e";
+                buttonElement.style.borderColor = "#22c55e";
+                
+                setTimeout(() => {
+                    buttonElement.innerHTML = originalHTML;
+                    buttonElement.style.color = "";
+                    buttonElement.style.borderColor = "";
+                }, 2000);
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+            });
+        }
+    </script>
+</body>
+</html>
